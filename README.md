@@ -1,11 +1,37 @@
-<div align="center">
+# India Trade Insights API
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A professional market analysis service that identifies trade opportunities in specific Indian sectors using AI-powered intelligence.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **AI Analysis:** Powered by Gemini 3 Flash with live web search.
+- **Sector Focus:** Specialized in Indian market dynamics, policies, and trends.
+- **Security:** 
+  - Rate limiting (100 requests / 15 mins).
+  - Proxy-aware IP tracking.
+  - Input validation.
+- **Output:** Generates structured Markdown reports ready for export.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Technical Stack
+- **Frontend:** React 19, Tailwind CSS, Motion.
+- **Backend:** Node.js, Express.
+- **AI:** Google Gemini SDK (@google/genai).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## API Endpoints
+- `GET /api/health`: Check system status.
+- `GET /api/history`: Retrieve recent analysis metadata.
+- `POST /api/log-analysis`: Log a new analysis event.
 
-</div>
+## Setup
+1. Add your `GEMINI_API_KEY` to the AI Studio Secrets.
+2. The application will automatically use the key for analysis.
+3. Run `npm run dev` to start the full-stack environment.
+
+## Developer Task Requirements
+- [x] FastAPI (Node/Express equivalent)
+- [x] Session management (In-memory history)
+- [x] Rate limiting
+- [x] Security best practices
+- [x] Input validation
+- [x] Gemini AI Integration
+- [x] Web Search capability
+- [x] Structured Markdown output
